@@ -1156,13 +1156,6 @@ html.dark .job-link a:hover .job-led {
   width: 100%;
   height: auto;
 }
-
-.event-thumb:empty {
-  aspect-ratio: 1200 / 630;
-  background: url('/images/adventure-board-slot.svg') center no-repeat;
-  border: 2px dashed #ffc12e;
-}
-
 .event-detail,
 .event-action {
   margin-top: 5px;
